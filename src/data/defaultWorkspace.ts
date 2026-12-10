@@ -299,8 +299,8 @@ export const DEFAULT_README_CONFIG: ReadmeConfig = {
 };
 
 export const DEFAULT_PAGES_CONFIG: GitHubPagesConfig = {
-  githubUsername: 'your-username',
-  repoName: 'google-ai-portfolio',
+  githubUsername: 'toohau',
+  repoName: 'Google-AI-Professional-Certificate',
   branch: 'main',
   nodeVersion: '20',
   buildDir: 'dist',
